@@ -3,11 +3,10 @@ import { MovieList } from "./components/movie-list";
 
 function App() {
   return (
-    <>
-      <p>hi</p>
+    <div className="p-10 space-y-10">
       <MovieInput />
       <MovieList />
-    </>
+    </div>
   );
 }
 

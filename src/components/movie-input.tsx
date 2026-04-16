@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { useDispatch } from "react-redux";
 import { addMovie } from "../store/movie-slice";
+import { Input } from "./ui/input";
+import { Button } from "./ui/button";
 
 export const MovieInput = () => {
   const [newMovie, setNewMovie] = useState("");
@@ -15,12 +17,12 @@ export const MovieInput = () => {
   };
 
   return (
-    <>
-      <input
+    <div className="flex gap-2">
+      <Input
         onChange={(e) => setNewMovie(e.target.value)}
         value={newMovie}
       />
-      <button onClick={handleAddMovie}> Add Movie</button>
-    </>
+      <Button onClick={handleAddMovie}> Add Movie</Button>
+    </div>
   );
 };
