@@ -1,6 +1,6 @@
 import { useSelector, useDispatch } from "react-redux";
 import { removeMovie } from "../store/movie-slice";
-import type { RootState } from "../store";
+import type { RootState } from "@/store";
 import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
 import { Button } from "./ui/button";
 
